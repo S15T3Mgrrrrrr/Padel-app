@@ -11,5 +11,6 @@ Kjører på GitHub Pages: https://s15t3mgrrrrrr.github.io/Padel-app/
 | `vendor/dc-runtime.js` | Kjøremiljøet som tegner malen i `index.html`. Ikke rediger. |
 | `vendor/react*.js` | React 18.3.1. Ikke rediger. |
 | `fonts/` | Fonten Archivo. |
+| `icons/` | Hjemskjerm-ikonet (svart med hvit P). |
 
 Data (kamper, spillere, oppsett) lagres i nettleseren under nøkkelen `padel.scorekeeper.v1`, knyttet til adressen over.
